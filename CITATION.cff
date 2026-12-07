@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or the benchmark, please cite the letter."
+title: "Turning Escapes into Detectors: code, benchmark generator and results"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Surahman
+    given-names: Dedi
+    affiliation: "National Cheng Kung University"
+  - family-names: Hsieh
+    given-names: Yu-Ming
+    affiliation: "National Cheng Kung University"
+keywords:
+  - semiconductor manufacturing
+  - lot disposition
+  - fault detection
+  - continual learning
+  - WM-811K
+preferred-citation:
+  type: article
+  title: "Turning Escapes into Detectors: Self-Updating Factor Units for Online Lot Disposition in Semiconductor Manufacturing"
+  authors:
+    - family-names: Surahman
+      given-names: Dedi
+    - family-names: Hsieh
+      given-names: Yu-Ming
+  journal: "IEEE Robotics and Automation Letters"
+  status: submitted

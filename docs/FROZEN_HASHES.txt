@@ -1,0 +1,27 @@
+SHA-256 of the code files, recorded before the confirmation seeds of each design were run.
+
+Frozen system (seeds 73-74; later seeds 77-85 with the same code)
+stream4c.py            a6fba88afb8dea997ed83a4b9e5357852f1954b9b370d7f762af7411465213cb
+stream4.py             c81ce850311203a9e2929d8e5c247cd74ee25c443e4a4e83b79c81b077659de9
+stream.py              43da7fd433104608dab29163e9adaa44b57c1a5ff6b8cb637ec496b648b88798
+lfe.py                 87ed8797035326520ae02cface8fb3b1e30e1a58ced95943de4d29c34811d8b8
+dgls_apply.py          4881fbd752eba08a2ff296453a05157e45d467253024bd0ada647774d3bbfd5f
+dgls3.py               52089180b60434df6f757a1542c39995dbd152bf54f9a63eb63b24b440646926
+diagnose.py            284a98c8e9f90da47100168afca27e7b5c29eda3b59e24aab6d94eea3ef61a44
+dgls_attempt2_frozen.py 6da384f8d760614ee300c32cc8f20132dd7c91733a9ba292bf3ab4a7fd07ce75
+bench_lot.py           aa60491c60ab43413edda44d90b563ebd8abd7c2b8b9c02c4c264aba37c53817
+factor_map.py          bdb80b84b11440b30ed71352e4ff4fa4bda12a7c1dc38bf82ad0b3bcc7cfeb75
+core_experiments.py    99088831b410c1e71970b6e0635e80a6b8d1a58384de2a6df317a11a65f57a94
+check_protocol_v4c.py  a5325379ca78abec83c91f8d6228babbcfe495bf5d998e41b2ed379bf843544c  (seeds 73-74)
+check_protocol_v4c.py  63c56a5a0b8329d5ab99704b30230467691cec64d7e4ca930693abe1eccdb39d  (seeds 77-85: seed list and
+                       result-file name read from two environment variables; endpoint code unchanged)
+
+Inspection lane (seeds 75-76)
+stream6.py             968d1b14f48aee5839ac26861568f676fcabb2ca58655fb05d3e83241601170b
+stream7.py             6aaf1606f6eca8da222e612ff782fd9a37b1d8cc33ca696deaa682c61d8cc660
+hybrid.py              1000c5096f27800bd3ca3f37a26d46fe87e163a62079fe8b9a6170d3c7e9b498
+check_protocol_v6.py   89a235c7de20da7afd956bb13d34538470fbd4b7ef5191606ce3f3987c9ae32c
+
+Model-class selection per unit (seeds 77-78)
+upgrade8.py            a92676c200136c4d099e618f18927aa02305af1aab47bd1026fc5bdfeaf40050
+stream8.py             9d1f0058f4c95ab97bd09ae1d448de48d7fb1ac519bf678fe9e41f21c8927135
