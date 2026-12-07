@@ -1,0 +1,11 @@
+{
+  "title": "Turning Escapes into Detectors: code, benchmark generator and results",
+  "description": "Code, LotBench-811K benchmark generator (built on the public WM-811K wafer maps), confirmation protocol with all addenda, and per-seed results for the IEEE RA-L letter 'Turning Escapes into Detectors: Self-Updating Factor Units for Online Lot Disposition in Semiconductor Manufacturing'. Production data analysed in the letter are confidential under agreements with the industrial partners and are not included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Surahman, Dedi", "affiliation": "National Cheng Kung University"},
+    {"name": "Hsieh, Yu-Ming", "affiliation": "National Cheng Kung University"}
+  ],
+  "keywords": ["semiconductor manufacturing", "lot disposition", "fault detection", "continual learning", "WM-811K"]
+}
